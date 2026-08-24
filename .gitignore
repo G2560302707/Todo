@@ -1,0 +1,8 @@
+node_modules
+dist
+release
+*.zip
+data
+.DS_Store
+*.local
+.vscode

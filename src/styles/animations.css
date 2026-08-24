@@ -1,0 +1,210 @@
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.22);
+  }
+  55% {
+    transform: scale(0.94);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes check-draw {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 0.65;
+  }
+}
+
+@keyframes quote-swap {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  12%,
+  88% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes bounce-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.anim-fade-up {
+  animation: fade-up 0.6s var(--ease-out) both;
+}
+
+.anim-stagger > * {
+  animation: fade-up 0.5s var(--ease-out) both;
+}
+.anim-stagger > *:nth-child(1) {
+  animation-delay: 0.04s;
+}
+.anim-stagger > *:nth-child(2) {
+  animation-delay: 0.08s;
+}
+.anim-stagger > *:nth-child(3) {
+  animation-delay: 0.12s;
+}
+.anim-stagger > *:nth-child(4) {
+  animation-delay: 0.16s;
+}
+.anim-stagger > *:nth-child(5) {
+  animation-delay: 0.2s;
+}
+.anim-stagger > *:nth-child(6) {
+  animation-delay: 0.24s;
+}
+
+.list-enter-active {
+  transition: all 0.45s var(--ease-spring);
+}
+.list-leave-active {
+  transition: all 0.28s var(--ease-soft);
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+.list-enter-from {
+  opacity: 0;
+  transform: translateY(16px) scale(0.97);
+}
+.list-leave-to {
+  opacity: 0;
+  transform: translateX(-16px) scale(0.96);
+}
+.list-move {
+  transition: transform 0.45s var(--ease-spring);
+}
+
+.modal-enter-active,
+.modal-leave-active {
+  transition: opacity 0.28s var(--ease-soft);
+}
+.modal-enter-active .modal-card,
+.modal-leave-active .modal-card {
+  transition: transform 0.45s var(--ease-spring), opacity 0.3s ease;
+}
+.modal-enter-from,
+.modal-leave-to {
+  opacity: 0;
+}
+.modal-enter-from .modal-card {
+  opacity: 0;
+  transform: translateY(24px) scale(0.92);
+}
+.modal-leave-to .modal-card {
+  opacity: 0;
+  transform: translateY(12px) scale(0.96);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.view-enter-active {
+  animation: fade-up 0.45s var(--ease-out);
+}
+.view-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.view-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.view-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
